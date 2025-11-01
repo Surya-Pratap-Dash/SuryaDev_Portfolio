@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Surya's Portfolio</title>
+  <link rel="icon" href="Image/engineer.ico">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
+    integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Montserrat:wght@400;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.1/css/all.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.1/css/all.min.css">
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"
+    integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI"
+    crossorigin="anonymous"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BN4QM63VTE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-BN4QM63VTE');
+</script>
+  <style>
+    /* Custom Styles */
+
+    .spark-icon {
+      width: 90px;
+      height: 90px;
+    }
+
+    .jmeter-icon {
+      width: 80px;
+      height: 80px;
+      /* Add any other styles you want */
+    }
+
+    .hadoop-icon {
+      width: 90px;
+      height: 90px;
+    }
+
+    .spring-icon {
+      width: 90px;
+      height: 90px;
+    }
+
+    .jenkins-icon {
+      width: 90px;
+      height: 90px;
+      /* Add any other styles you want */
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    .navbar {
+      background-color: #ffffff;
+    }
+
+    .navbar-brand {
+      font-family: 'Arizonia', cursive;
+      font-size: 2rem;
+    }
+
+    .nav-link {
+      color: #333;
+    }
+
+    .section-1 {
+      padding-top: 2rem;
+      text-align: center;
+    }
+
+    .Hello {
+      font-size: 3.5rem;
+      font-weight: 800;
+    }
+
+    .wave {
+      animation: wave-animation 2s infinite;
+      display: inline-block;
+    }
+
+    @keyframes wave-animation {
+      0% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
+
+      100% {
+        transform: translateY(0);
+      }
+    }
+
+    .typed-text {
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .cursor {
+      font-weight: 700;
+      animation: blink-animation 0.7s infinite;
+    }
+
+    @keyframes blink-animation {
+      0% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .social_media_icon {
+      margin-top: 2rem;
+    }
+
+    .social_media_icon a {
+      margin-right: 1rem;
+      font-size: 1.5rem;
+      color: #333;
+    }
+
+    .social_media_icon a:hover {
+      color: #007bff;
+    }
+
+    #Whatido {
+      padding: 4rem 0;
+      background-color: #f8f9fa;
+    }
+
+    #Whatido h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 3rem;
+    }
+
+    .Feature-first-image,
+    .Feature-second-image,
+    .Feature-third-image {
+      display: flex;
+      align-items: center;
+    }
+
+    .Feature-svg-image,
+    .Feature-svg-image-3 {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .Feature-Heading {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 2rem;
+    }
+
+    .dev-icon {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .dev-icon li {
+      margin: 0 1rem;
+      list-style: none;
+    }
+
+    .Features-paragraph {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+    .footer a {
+      color: #fff;
+    }
+
+    .footer a:hover {
+      color: #007bff;
+    }
+  
+  </style>
+  <script>
+
+    // JavaScript to handle the loading process and redirect to the main page
+    window.addEventListener("load", function () {
+      // Hide the loading page
+      const loadingPage = document.querySelector(".loading-page");
+      if (loadingPage) {
+        loadingPage.style.display = "none";
+      }
+    });
+
+  </script>
+</head>
+
+<body class="container-fluid body_section">
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light ">
+      <a class="navbar-brand brand-name" href="#">Surya Pratap Dash</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link headerachor" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link headerachor" href="Education.html">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link headerachor" href="skill.html">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link headerachor" href="Project.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link headerachor" href="contact.html">Contact Me</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section id="Home">
+    <div class="row column1">
+      <div class="col-lg-6 col-md-6 first-image">
+        <img class="boyimage" src="Image/20200630_162659.gif" alt="">
+      </div>
+      <div class="col-lg-6 section-1">
+        <h1 class="Hello">Hey! I'm Surya Pratap Dash<span class="wave">👋</span></h1>
+        <div class="hacker-container">
+          <span class="prefix">I am</span>
+          <div class="hacker-text"></div>
+          <div class="cursor"></div>
+        </div>
+        
+        <style>
+          .hacker-container {
+            display: flex;
+            align-items: center;
+          }
+        
+          .prefix {
+            margin-right: 10px;
+            font-size: 2rem;
+          }
+        
+          .hacker-text {
+            white-space: pre;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2rem;
+            font-weight: bold;  /* Makes the text bold */
+            color: black;       /* Makes the text black */
+          }
+        
+          .cursor {
+            width: 10px;
+            height: 2rem;
+            background-color: #00ff99;
+            margin-left: 5px;
+            animation: blink 0.7s infinite;
+          }
+        
+          @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+          }
+        </style>
+        
+        <script>
+          const roles = [
+            "AI Engineer",
+            "Machine Learning Engineer",
+            "Python Developer",
+            "Data Scientist",
+            "Software Developer",
+            "Back-end Developer"
+          ];
+        
+          const glyphs = "アァイィウゥエェオカキクケコサシスセソタチツテトナニヌネノ中日文#%$&@!?あいうえお1234567890";
+        
+          let currentIndex = 0;
+          let interval;
+          const element = document.querySelector('.hacker-text');
+        
+          function randomChar() {
+            return glyphs[Math.floor(Math.random() * glyphs.length)];
+          }
+        
+          function decryptText(text) {
+            let display = Array(text.length).fill('');
+            let progress = 0;
+        
+            clearInterval(interval);
+            interval = setInterval(() => {
+              for (let i = 0; i < text.length; i++) {
+                if (i < progress) {
+                  display[i] = text[i];
+                } else {
+                  display[i] = randomChar();
+                }
+              }
+              element.textContent = display.join('');
+              progress++;
+        
+              if (progress > text.length) {
+                clearInterval(interval);
+                setTimeout(() => {
+                  currentIndex = (currentIndex + 1) % roles.length;
+                  decryptText(roles[currentIndex]);
+                }, 2000);
+              }
+            }, 80);
+          }
+        
+          decryptText(roles[currentIndex]);
+        </script>
+        
+        
+
+        <p>A passionate AI Engineer and Python Developer specializing in Machine Learning, Data Science, and Back-end Development.</p>
+
+        <div class="social_media_icon">
+          <a class="btn" href="https://www.instagram.com/s.p.d._46/?igsh=MTJpdW14eGFoMG9mbg%3D%3D#" target=_blank>
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/surya-pratap-dash-b5b496287/" target=_blank>
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a class="btn" href="https://www.facebook.com/suryap.panda.5" target=_blank>
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a class="btn" href="mailto:suryapratapdash594@gmail.com" target=_blank>
+            <i class="fab fa-google"></i>
+          </a>
+	  <a class="btn" href="hhttps://suryapdash.blogspot.com/" target="_blank">
+  <i class="fab fa-blogger"></i> Blog
+</a>
+        </div>
+      </div>
+      <div class="Image-boy col-lg-6"><img class="boy" src="Image/Boy-image.png" alt=""></div>
+    </div>
+  </section>
+
+
+  <section id="Whatido">
+    <h1>What I'm Doing ?</h1>
+    <div class="row feature-3">
+      <div class="col-lg-6 col-md-6 feature-web">
+        <h1 class="Feature-Heading">AI Engineer</h1>
+        <ul class="dev-icon">
+          <li><i class="fab fa-python fa-5x" style="color:#3776ab"></i></li>
+          <li><img class="spring-icon" src="Image/langgraph.svg" alt=""></li>
+          <li><img class="spring-icon" src="Image/llama.svg" alt=""></li>
+          <li><img class="spring-icon" src="Image/openai.svg" alt=""></li>
+          <li><img class="spring-icon" src="Image/hugging.svg" alt=""></li>
+          <li><img class="spring-icon" src="Image/FastApi.svg" alt=""></li>
+        </ul>
+        <div class="Data-Analytic">
+          <p class="Features-paragraph">
+            💥 Designed and built end-to-end AI pipelines using LangChain, Hugging Face, and Azure OpenAI.</p>
+          <p class="Features-paragraph">
+            💥 Developed and optimized AI agent workflows for retrieval-augmented generation (RAG).</p>
+          <p class="Features-paragraph">
+            💥 Tech Stack: Python, LangChain, Hugging Face, Azure OpenAI, TensorFlow, Keras, Streamlit, Docker </p>
+        </div>
+      </div>
+
+
+      <div class="col-lg-6 col-md-6 Feature-second-image text-center">
+      <img class="Feature-svg-image img-fluid" src="Image/aie.gif" alt="AI Engineer">
+    </div>
+    </div>
+    
+    <div class="row feature-2">
+      <div class="col-lg-6 col-md-6 Feature-first-image ">
+        <img class="Feature-svg-image" src="Image/dataengineer.gif" alt="">
+      </div>
+      <div class="col-lg-6 col-md-6">
+        <h1 class="Feature-Heading">Data Scientist</h1>
+        <ul class="dev-icon">
+          <li><i class="fab fa-python fa-5x" style="color:#3776ab"></i></li>
+          <li><i class='fas fa-brain fa-5x' style='color:#f39c12; font-size:80px;'></i></li>
+          <li><i class='fas fa-database fa-5x' style='color:#008080; font-size:80px;'></i></li>
+           <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" 
+            alt="Scikit-learn" 
+            style="width: 55px; height:auto; margin:0 8px;">
+           <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg" 
+            alt="TensorFlow" 
+            style="width:60px; height:auto; margin:0 10px;">
+          <li><i class='fab fa-docker fa-5x' style='color:#0db7ed; font-size:80px;'></i></li>
+        </ul>
+        <div class="Data-Analytic">
+          <p class="Features-paragraph">
+            💥 Built and deployed <strong>Machine Learning and Deep Learning models</strong> for emotion detection, prediction, and data-driven insights.</p>
+          <p class="Features-paragraph">
+            💥  Performed <strong>data preprocessing, feature engineering, and model optimization</strong> using Scikit-learn, TensorFlow, and Keras.</p>
+          <p class="Features-paragraph">
+    💥 Designed and implemented <strong>end-to-end AI pipelines</strong> with LangChain and Hugging Face, integrating OpenAI for intelligent automation.</p>
+  <p class="Features-paragraph">
+    💥 <strong>Tech Stack:</strong> Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras, LangChain, Hugging Face, Streamlit, Docker, MySQL</p>
+</div>
+      </div>
+    </div>
+    <div class="row feature-3">
+      <div class="col-lg-6 col-md-6 feature-web">
+        <h1 class="Feature-Heading">Python Developer</h1>
+<ul class="dev-icon">
+  <li><i class="fab fa-python fa-5x" style="color:#3776ab;"></i></li>
+  <li><i class="fas fa-code fa-5x" style="color:#f39c12;"></i></li>
+  <li><i class="fas fa-database fa-5x" style="color:#008080;"></i></li>
+  <li><i class="fab fa-docker fa-5x" style="color:#0db7ed;"></i></li>
+  <li><i class="fas fa-server fa-5x" style="color:#6c63ff;"></i></li>
+  <li><i class="fas fa-network-wired fa-5x" style="color:#27ae60;"></i></li>
+</ul>
+
+<div class="Data-Analytic">
+  <p class="Features-paragraph">
+    💥 Developed and deployed <strong>AI and data-driven applications</strong> using Python, Scikit-learn, and TensorFlow.</p>
+  <p class="Features-paragraph">
+    💥 Built and maintained <strong>RESTful APIs and backend systems</strong> with Django and Flask frameworks.</p>
+  <p class="Features-paragraph">
+    💥 Performed <strong>data preprocessing, feature engineering, and model optimization</strong> for predictive analytics projects.</p>
+  <p class="Features-paragraph">
+    💥 <strong>Tech Stack:</strong> Python, Django, Flask, Pandas, NumPy, Scikit-learn, TensorFlow, MySQL, Streamlit, Docker</p>
+</div>
+      </div>
+      <div class="col-lg-6 col-md-6 Feature-second-image ">
+        <img class="Feature-svg-image" src="Image/javadevloper.gif" alt="">
+      </div>
+    </div>
+    <div class="row feature-3">
+      <div class="col-lg-6 col-md-6 Feature-third-image">
+        <img class="Feature-svg-image-3" src="Image/sdet.gif" alt="">
+      </div>
+      <div class="col-lg-6 col-md-6 feature-coding">
+        <h1 class="Feature-Heading">Back-end Developer</h1>
+<ul class="dev-icon">
+  <li><i class="fab fa-python fa-5x" style="color:#3776ab;"></i></li>
+  <li><i class="fas fa-server fa-5x" style="color:#6c63ff;"></i></li>
+  <li><i class="fas fa-database fa-5x" style="color:#008080;"></i></li>
+  <li><i class="fab fa-docker fa-5x" style="color:#0db7ed;"></i></li>
+  <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django" style="width:55px; height:auto;"></li>
+  <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" style="width:55px; height:auto;"></li>
+  <li><i class="fas fa-network-wired fa-5x" style="color:#27ae60;"></i></li>
+</ul>
+
+<div class="Data-Analytic">
+  <p class="Features-paragraph">
+    💥 Designed and developed <strong>RESTful APIs</strong> and <strong>server-side logic</strong> using Django and Flask frameworks.</p>
+  <p class="Features-paragraph">
+    💥 Integrated <strong>MySQL databases</strong> with backend services and optimized queries for performance and scalability.</p>
+  <p class="Features-paragraph">
+    💥 Deployed containerized applications using <strong>Docker</strong> and managed environment configurations for seamless deployment.</p>
+  <p class="Features-paragraph">
+    💥 <strong>Tech Stack:</strong> Python, Django, Flask, MySQL, REST API, Docker, Git, Postman</p>
+</div>
+      </div>
+    </div>
+
+  </section>
+  <footer class=footer>Developed with ❤️ by Surya Pratap</footer>
+</body>
+
+</html>

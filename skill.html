@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surya's Portfolio</title>
+  <link rel="icon" href="Image/engineer.ico">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  <script src="https://code.iconify.design/1/1.0.7/iconify.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Arizonia&family=Montserrat:wght@400;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.4.1/css/all.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.1/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #ffffff;
+      padding: 10px;
+    }
+
+    .navbar-brand {
+      font-family: 'Arizonia', cursive;
+      font-size: 24px;
+    }
+
+    .nav-link {
+      color: #333;
+      font-weight: 600;
+    }
+
+    .nav-link:hover {
+      color: #00bfff;
+    }
+
+    .Section1 {
+      margin-top: 40px;
+    }
+
+    .skill-img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    #SkillBox {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .Skill-heading {
+      font-family: 'Arizonia', cursive;
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 30px;
+    }
+
+    .SkillBar {
+      margin-bottom: 20px;
+    }
+
+    .Skill-Area {
+      display: flex;
+      align-items: center;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .Skill-Area span,
+    .Skill-Area img {
+      margin-right: 10px;
+    }
+
+    /* Icon and image sizing */
+    .Skill-Area img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+    }
+
+    .progress {
+      height: 12px;
+      background-color: #e6e6e6;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Sky blue gradient progress bars */
+    .progress-bar {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+    }
+
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+    .DetailsSection,
+    .ToolsSection {
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    .Details-Heading,
+    .Tools-Heading {
+      font-family: 'Arizonia', cursive;
+      font-size: 36px;
+      font-weight: 800;
+    }
+
+    .Details-list,
+    .Tools-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .Details-item,
+    .Tools-item {
+      margin-bottom: 10px;
+      font-size: 18px;
+      line-height: 1.6;
+      position: relative;
+      padding-left: 30px;
+    }
+
+    .Details-item .iconify,
+    .Tools-item .iconify {
+      position: absolute;
+      left: 0;
+      top: 5px;
+      color: #4CAF50;
+    }
+  </style>
+</head>
+
+<body class="container-fluid body_section">
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <a class="navbar-brand brand-name" href="#">Surya Pratap Dash</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link headerachor" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link headerachor" href="Education.html">Education</a></li>
+          <li class="nav-item"><a class="nav-link headerachor" href="skill.html">Experience</a></li>
+          <li class="nav-item"><a class="nav-link headerachor" href="Project.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link headerachor" href="contact.html">Contact Me</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="Section1">
+    <div class="row">
+      <div class="col-lg-6 col-md-6">
+        <img class="skill-img" src="Image/Skills.svg" alt="">
+      </div>
+
+      <div class="col-lg-6 col-md-6">
+        <div id="SkillBox">
+          <center class="Skill-heading">Proficiency</center>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:python" data-width="30"></span> Python</div>
+            <div class="progress"><div class="progress-bar" style="width: 95%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="vscode-icons:file-type-django" data-width="30"></span> Django</div>
+            <div class="progress"><div class="progress-bar" style="width: 90%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:nodejs-icon" data-width="30"></span> Node.js / Express.js</div>
+            <div class="progress"><div class="progress-bar" style="width: 85%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:react" data-width="30"></span> React.js / React Native</div>
+            <div class="progress"><div class="progress-bar" style="width: 80%;"></div></div>
+          </div>
+
+          <!-- Working Scikit-learn Image -->
+          <div class="SkillBar">
+            <div class="Skill-Area">
+              <img src="Image/scikit-learn.jpg" alt="scikit-learn logo">
+              Machine Learning / Scikit-Learn
+            </div>
+            <div class="progress"><div class="progress-bar" style="width: 88%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:tensorflow" data-width="30"></span> TensorFlow / Deep Learning</div>
+            <div class="progress"><div class="progress-bar" style="width: 82%;"></div></div>
+          </div>
+
+          <!-- Local LangChain Image -->
+          <div class="SkillBar">
+            <div class="Skill-Area">
+              <img src="Image/langchain.png" alt="LangChain logo">
+              LangChain / Hugging Face
+            </div>
+            <div class="progress"><div class="progress-bar" style="width: 86%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:mysql" data-width="30"></span> MySQL / MongoDB</div>
+            <div class="progress"><div class="progress-bar" style="width: 90%;"></div></div>
+          </div>
+
+          <div class="SkillBar">
+            <div class="Skill-Area"><span class="iconify" data-icon="logos:docker-icon" data-width="30"></span> Docker / Git / Postman</div>
+            <div class="progress"><div class="progress-bar" style="width: 85%;"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details Section -->
+  <section class="DetailsSection py-4">
+    <div class="container">
+      <h2 class="Details-Heading text-center mb-4">Details</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <ul class="Details-list">
+            <li class="Details-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Passionate Full-Stack Developer and Backend Engineer skilled in building modern, scalable web and mobile applications.</li>
+            <li class="Details-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Experienced in REST API development, server-side logic, and database design using Node.js, Express.js, and MySQL.</li>
+            <li class="Details-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Built AI-integrated applications using LangChain, LangGraph, and OpenManus to implement agentic RAG workflows.</li>
+            <li class="Details-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Adept at Docker-based deployments and testing REST APIs with Postman and automated scripts.</li>
+            <li class="Details-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Experienced in end-to-end web application development — from frontend UI to backend architecture.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools Section -->
+  <section class="ToolsSection py-4">
+    <div class="container">
+      <h2 class="Tools-Heading text-center mb-4">Tools & Technologies</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <ul class="Tools-list">
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Languages: Python, JavaScript, C++</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Backend: Django, Node.js, Express.js</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Frontend: React.js, React Native, HTML, CSS, Bootstrap</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Databases: MySQL, MongoDB</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> AI Tools: LangChain, LangGraph, MCP, OpenManus, HuggingFace</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> DevOps: Docker, Git, Postman</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Cloud: AWS (Basics), Render, Netlify</li>
+            <li class="Tools-item"><span class="iconify" data-icon="ion:checkmark-circle"></span> Version Control: Git & GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">Developed with ❤️ by Surya Pratap</footer>
+</body>
+</html>
